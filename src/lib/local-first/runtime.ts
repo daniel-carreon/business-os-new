@@ -39,13 +39,7 @@ const MIRROR_RANGE_PAST_DAYS = 60
 const MIRROR_RANGE_FUTURE_DAYS = 180
 
 const SNAPSHOT_TARGETS: Array<{ module: string; key: string; url: string }> = [
-  { module: 'dashboard', key: 'radar:business', url: '/api/analytics/business' },
-  { module: 'dashboard', key: 'dashboard:ml', url: '/api/analytics/ml' },
-  { module: 'intel', key: 'radar:intel', url: '/api/analytics/intel' },
-  { module: 'comments', key: 'comments:queue', url: '/api/comments/queue' },
-  { module: 'comments', key: 'bandeja:leads', url: '/api/comments/leads' },
   { module: 'ops', key: 'cron:jobs', url: '/api/cron' },
-  { module: 'business', key: 'business:polar', url: '/api/analytics/polar' },
 ]
 
 type MirrorTask = {
